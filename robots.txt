@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nxeacademy.github.io/doctor-3d-portfolio-website/sitemap.xml
